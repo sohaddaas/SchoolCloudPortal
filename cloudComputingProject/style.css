@@ -1,0 +1,379 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #123b55;
+    --secondary: #0d9488;
+    --background: #f1f5f9;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    direction: rtl;
+    line-height: 1.8;
+}
+
+/* Header */
+
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand h1 {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.brand p {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #5eead4;
+}
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #123b55,
+        #0d9488
+    );
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 750px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--secondary);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.hero .button {
+    background: white;
+    color: var(--primary);
+}
+
+.button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Main Container */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+section h2 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: white;
+}
+
+/* Statistics */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    border-top: 4px solid var(--secondary);
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+.stat-card h2 {
+    color: var(--secondary);
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+/* Filters */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.filters label {
+    font-weight: 700;
+}
+
+select {
+    padding: 10px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    font-family: inherit;
+    color: var(--text);
+    min-width: 180px;
+}
+
+/* Units */
+
+.units-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(240px, 1fr)
+    );
+    gap: 20px;
+}
+
+.unit-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border-right: 5px solid var(--secondary);
+    box-shadow: 0 4px 15px #0000000d;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.unit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #00000015;
+}
+
+.unit-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.unit-card p {
+    color: var(--muted);
+}
+
+/* Lessons */
+
+#lessons-section,
+#resources-section,
+#about {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+.lesson-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lesson-card:hover {
+    background: #ccfbf1;
+    border-color: var(--secondary);
+}
+
+.lesson-card h3 {
+    color: var(--primary);
+    font-size: 17px;
+}
+
+/* Educational Resources */
+
+.resource-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.resource-card h3 {
+    color: var(--primary);
+    font-size: 17px;
+}
+
+.resource-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.download-button {
+    display: inline-block;
+    background: var(--secondary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.download-button:hover {
+    background: #0f766e;
+}
+
+.empty-message {
+    color: var(--muted);
+    text-align: center;
+    padding: 25px;
+}
+
+.error-message {
+    color: #b91c1c;
+    background: #fef2f2;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Keyboard Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid #0d9488;
+    outline-offset: 4px;
+}
+
+/* Footer */
+
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+#connection-status {
+    color: #99f6e4;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .resource-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .download-button {
+        text-align: center;
+    }
+}
