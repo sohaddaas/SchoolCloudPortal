@@ -1,75 +1,143 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>School Cloud Portal</title>
+    <title>البوابة المدرسية السحابية</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h2>🎓 School Cloud Portal</h2>
+    <header class="header">
+        <div class="brand">
+            <h1>🎓 البوابة المدرسية السحابية</h1>
+            <p>School Cloud Portal</p>
+        </div>
 
         <nav>
-            <a href="#home">Home</a>
-            <a href="#news">News</a>
-            <a href="#activities">Activities</a>
-            <a href="#students">Students</a>
+            <a href="#home">الرئيسية</a>
+            <a href="#curriculum">المناهج الدراسية</a>
+            <a href="#about">عن المنصة</a>
         </nav>
     </header>
 
     <section class="hero" id="home">
-        <h1>Welcome to Our School</h1>
-        <p>Learning, Creativity and Success</p>
 
-        <a class="button" href="#news">
-            Explore School News
+        <h1>مستقبلك التعليمي يبدأ هنا</h1>
+
+        <p>
+            منصة تعليمية سحابية للوصول إلى الدروس
+            والمصادر التعليمية في أي وقت ومن أي مكان.
+        </p>
+
+        <a class="button" href="#curriculum">
+            تصفح المناهج الدراسية
         </a>
+
     </section>
 
-    <main>
-        <section class="cards">
+    <main class="container">
 
-            <article class="card" id="news">
-                <h2>📰 School News</h2>
-                <p>Read the latest school announcements.</p>
-            </article>
+        <section class="statistics">
 
-            <article class="card" id="activities">
-                <h2>📅 Activities</h2>
-                <p>Discover school events and activities.</p>
-            </article>
+            <div class="stat-card">
+                <h2 id="units-count">--</h2>
+                <p>الوحدات الدراسية</p>
+            </div>
 
-            <article class="card" id="students">
-                <h2>👩‍🎓 Students</h2>
-                <p>Explore student services and resources.</p>
-            </article>
+            <div class="stat-card">
+                <h2 id="lessons-count">--</h2>
+                <p>الدروس التعليمية</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="resources-count">--</h2>
+                <p>المصادر التعليمية</p>
+            </div>
 
         </section>
 
-        <section class="announcement">
-            <h2>Latest Announcement</h2>
-            <p id="announcementText">
-                No announcements yet.
+        <section id="curriculum">
+
+            <h2>📚 المناهج الدراسية</h2>
+
+            <div class="filters">
+
+                <label for="grade">الصف الدراسي</label>
+
+                <select id="grade">
+                    <option value="10">الصف العاشر</option>
+                </select>
+
+                <label for="subject">المادة الدراسية</label>
+
+                <select id="subject">
+                    <option value="المهارات الرقمية">
+                        المهارات الرقمية
+                    </option>
+                </select>
+
+            </div>
+
+            <h2>الوحدات الدراسية</h2>
+
+            <div id="units-container" class="units-grid">
+                <p>جارٍ تحميل الوحدات الدراسية...</p>
+            </div>
+
+        </section>
+
+        <section id="lessons-section" hidden>
+
+            <h2 id="selected-unit-title"></h2>
+
+            <div id="lessons-container"></div>
+
+        </section>
+
+        <section id="resources-section" hidden>
+
+            <h2 id="selected-lesson-title"></h2>
+
+            <div id="resources-container"></div>
+
+        </section>
+
+        <section id="about">
+
+            <h2>عن المنصة</h2>
+
+            <p>
+                البوابة المدرسية السحابية منصة تعليمية
+                تعتمد على تقنيات الحوسبة السحابية
+                لتوفير المصادر التعليمية وإدارة المحتوى
+                الرقمي بطريقة منظمة وقابلة للتوسع.
             </p>
 
-            <button id="showMessageBtn">
-                Show Welcome Message
-            </button>
         </section>
+
     </main>
 
     <footer>
-        <p>© 2026 School Cloud Portal</p>
+
+        <p>البوابة المدرسية السحابية © 2026</p>
+
+        <p id="connection-status" role="status">
+            جارٍ الاتصال بالخادم السحابي...
+        </p>
+
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
     <script src="script.js"></script>
 
 </body>
+
 </html>
